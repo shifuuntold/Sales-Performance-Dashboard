@@ -1,0 +1,16 @@
+# Power BI temp / cache-ish files
+*.pbix~
+*.tmp
+
+# Python cache if ever used later
+__pycache__/
+*.pyc
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / secrets
+.env
+.env.*
